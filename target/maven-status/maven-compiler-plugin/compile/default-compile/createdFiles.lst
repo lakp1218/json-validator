@@ -1,0 +1,4 @@
+com/api/validation/QuickStartExamples.class
+com/api/validation/CompositeValidationResult.class
+com/api/validation/ValidationResult.class
+com/api/validation/JsonValidator.class
